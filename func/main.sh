@@ -31,7 +31,7 @@ if [ -z "$user" ]; then
 fi
 
 # Internal variables
-HOMEDIR='/home'
+HOMEDIR='/hestia/home'
 BACKUP='/backup'
 BACKUP_GZIP=9
 BACKUP_DISK_LIMIT=95

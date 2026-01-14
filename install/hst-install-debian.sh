@@ -30,6 +30,9 @@ HESTIA_INSTALL_DIR="$HESTIA/install/deb"
 HESTIA_COMMON_DIR="$HESTIA/install/common"
 VERBOSE='no'
 
+mkdir -p "/hestia"
+mkdir -p "$/hestia/home"
+
 # Define software versions
 HESTIA_INSTALL_VER='1.10.0~alpha'
 # Supported PHP versions
